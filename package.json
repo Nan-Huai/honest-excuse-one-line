@@ -1,0 +1,1 @@
+{"description":"One honest line for a missed deadline: past-me swore it was basically done, and he was lying to both of us.","license":"MIT","main":"main.ts","name":"honest-excuse-one-line","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
